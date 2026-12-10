@@ -6,6 +6,26 @@
         <description>QuaFinder Updates</description>
         <language>en</language>
         <item>
+            <title>Version 0.2.51</title>
+            <description><![CDATA[
+                <h2>QuaFinder v0.2.51</h2>
+                <ul>
+                    <li>[Feature] <strong>다른 앱에서 폴더 열기.</strong> <code>open -a QuaFinder ~/Downloads</code>, Finder "다음으로 열기", 런처 앱이 보낸 폴더를 QuaFinder에서 엽니다. 그 폴더가 이미 탭으로 열려 있으면 그 탭(반대쪽 패널 포함)으로 이동하고, 없으면 활성 패널에 새 탭으로 엽니다. 파일을 보내면 담긴 폴더에서 그 파일에 포커스합니다. 창이 여러 개면 가장 최근에 쓰던 창이 받습니다. 기본 폴더 앱은 계속 Finder입니다.</li>
+                    <li>[Fix] 이름이 .zip 등 압축 확장자로 끝나는 폴더에 들어가지 못하던 문제.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Thu, 10 Dec 2026 15:45:02 +0900</pubDate>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/xeminix/xeminix_release/releases/download/v0.2.51/QuaFinder-0.2.51.dmg"
+                sparkle:version="65"
+                sparkle:shortVersionString="0.2.51"
+                sparkle:edSignature="ocp5mBdw6r7S9/ZpG4l+tT7YooGo1MyC/bkvGqIEIY5bQzlOW+CXgd47qjHQ2mLajciammNRro8rzXnCF/uFAg=="
+                length="13190689"
+                type="application/octet-stream"
+            />
+        </item>
+        <item>
             <title>Version 0.2.50</title>
             <description><![CDATA[
                 <h2>QuaFinder v0.2.50</h2>
